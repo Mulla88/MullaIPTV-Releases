@@ -7,5 +7,7 @@
   "win_exe": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/MullaIPTV-Setup-1.7.10.exe",
   "win_sha256": "140ae9344422a5ca7216a6c4fc33d400e48cf8e0ef7aa7fc4b19aa46559d3725",
   "win_portable": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/MullaIPTV-Portable-1.7.10.exe",
-  "win_portable_sha256": "404b22d45b9deef84560e90322185f231aacb9864e91c6569c52b6fdd69dcc58"
+  "win_portable_sha256": "404b22d45b9deef84560e90322185f231aacb9864e91c6569c52b6fdd69dcc58",
+  "apk": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/mullaiptv-1.7.10.0-release.apk",
+  "sha256": "1cbbab2f898cb74b02c55786169440a1c157120e9238a658ddb818d6f8fd0590"
 }
