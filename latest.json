@@ -1,13 +1,11 @@
 {
-  "version": "1.7.10",
-  "release_url": "https://github.com/Mulla88/MullaIPTV-Releases/releases/tag/v1.7.10",
-  "notes": "MullaIPTV v1.7.10 update.",
-  "linux_deb": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/mullaiptv-desktop_1.7.10_amd64.deb",
-  "linux_sha256": "1590aa298cd948133cf2cec07fdb5183537f7c3e3a2bb5c6c312c0321ec52843",
-  "win_exe": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/MullaIPTV-Setup-1.7.10.exe",
-  "win_sha256": "140ae9344422a5ca7216a6c4fc33d400e48cf8e0ef7aa7fc4b19aa46559d3725",
-  "win_portable": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/MullaIPTV-Portable-1.7.10.exe",
-  "win_portable_sha256": "404b22d45b9deef84560e90322185f231aacb9864e91c6569c52b6fdd69dcc58",
-  "apk": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.10/mullaiptv-1.7.10.0-release.apk",
-  "sha256": "1cbbab2f898cb74b02c55786169440a1c157120e9238a658ddb818d6f8fd0590"
+  "version": "1.7.11",
+  "release_url": "https://github.com/Mulla88/MullaIPTV-Releases/releases/tag/v1.7.11",
+  "notes": "MullaIPTV v1.7.11 update.",
+  "linux_deb": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.11/mullaiptv-desktop_1.7.11_amd64.deb",
+  "linux_sha256": "11cc0faa81969c5b0e0da0cc2ea9e35f1cc95fbe6592d682694fd9ec65887e95",
+  "win_exe": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.11/MullaIPTV-Setup-1.7.11.exe",
+  "win_sha256": "13a58bd103db0834103cf2bca64a6c6c5ab6ade53478909b98eae05b0c4237c7",
+  "win_portable": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.7.11/MullaIPTV-Portable-1.7.11.exe",
+  "win_portable_sha256": "86893a5778a1613839bd60225aba73d7584d9361990ca79d4756780e989855a6"
 }
