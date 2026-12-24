@@ -1,13 +1,7 @@
 {
-  "version": "1.8.4",
-  "release_url": "https://github.com/Mulla88/MullaIPTV-Releases/releases/tag/v1.8.4",
-  "notes": "MullaIPTV v1.8.4 update.",
-  "linux_deb": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.8.4/mullaiptv-desktop_1.8.4_amd64.deb",
-  "linux_sha256": "e588b20760c1637fbf4e0ef81903b4fbece4ce5c1de37ef5e886bf8c1aed5437",
-  "win_exe": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.8.4/MullaIPTV-Setup-1.8.4.exe",
-  "win_sha256": "6d8b3dd8135f73970f765b880838e1804d4c84997b273d4a69f9f27a007abbf5",
-  "win_portable": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.8.4/MullaIPTV-Portable-1.8.4.exe",
-  "win_portable_sha256": "33dd287664764edc25f6ac95ae76f8751060dbdef8bf7d9ea33f6582aa9a0ef6",
-  "apk": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.8.4/mullaiptv-1.8.4.0-release.apk",
-  "sha256": "898f30d20249a03a5a732082b6f98d97b23db61beacd5dc9d1c612b2ebbb612f"
+  "version": "1.8.5",
+  "apk": "https://github.com/Mulla88/MullaIPTV-Releases/releases/download/v1.8.5/mullaiptv-1.8.5.0-release.apk",
+  "sha256": "aeb5c6ae6b98e03cd8a4762060babd101fbf5e3471bfa7740f5573d4070ef1ec",
+  "release_url": "https://github.com/Mulla88/MullaIPTV-Releases/releases/tag/v1.8.5",
+  "notes": "MullaIPTV v1.8.5 update."
 }
